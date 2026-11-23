@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Радмир Шайхутдинов</title>
-<meta name="description" content="Разрабатываю AI-агентов, основал Бизнес-клуб МФТИ и веду практический курс по ИИ. Сооснователь стартапа голосового AI для стоматологий.">
+<meta name="description" content="Разрабатываю ИИ-агентов. Учусь на лучшем бизнес-бакалавриате России — МФТИ × Сколково. Основал Бизнес-клуб МФТИ и веду практические курсы по ИИ.">
 <meta property="og:title" content="Радмир Шайхутдинов">
-<meta property="og:description" content="Разрабатываю AI-агентов, основал Бизнес-клуб МФТИ и веду практический курс по ИИ.">
+<meta property="og:description" content="Разрабатываю ИИ-агентов. Учусь на лучшем бизнес-бакалавриате России — МФТИ × Сколково. Основал Бизнес-клуб МФТИ и веду практические курсы по ИИ.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://radmirbambo.github.io/">
 <meta property="og:image" content="https://radmirbambo.github.io/og.png">
@@ -74,8 +74,6 @@ a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1.5
   gap: 48px; align-items: center; padding: 26px 0 40px;
 }
 .lead { margin: 0 0 30px; font-size: clamp(22px, 2.4vw, 29px); line-height: 1.38; max-width: 25ch; text-wrap: pretty; }
-.nw { white-space: nowrap; }
-@media (min-width: 900px) { .nw-d { white-space: nowrap; } }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px; }
 .btn {
   display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px;
@@ -148,9 +146,6 @@ figure { margin: 0; }
 .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
 .cols p, .cols ol, .cols ul { margin: 0 0 12px; }
 .runin { font-weight: 700; font-style: italic; }
-.parts { list-style: none; padding: 0; }
-.parts li { margin: 0 0 12px; padding-left: 1.7em; text-indent: -1.7em; }
-.parts li > i:first-child { font-weight: 700; display: inline-block; width: 1.7em; text-indent: 0; }
 .dash { list-style: none; padding: 0; }
 .dash li { margin: 0 0 10px; padding-left: 1.1em; position: relative; }
 .dash li::before { content: ""; position: absolute; left: 0; top: .78em; width: .6em; height: 2px; background: var(--ink); }
@@ -184,13 +179,7 @@ figure { margin: 0; }
 .stratum-row.past { border-top: 1.5px dashed var(--rule); }
 .stratum-row p { margin: 0; max-width: 64ch; }
 
-.editor { padding: 72px 0 80px; }
-.editor .inner { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 0 40px; }
-.editor h2 { margin: 0; font: 800 34px/1 var(--cond); }
-.editor p { margin: 0 0 14px; font-size: 22px; line-height: 1.55; max-width: 44ch; }
-.editor .sign { font-style: italic; font-size: 19px; }
-
-.answers { background: var(--cover); color: var(--cover-ink); padding: 56px 0 64px; }
+.answers { background: var(--cover); color: var(--cover-ink); margin-top: 72px; padding: 56px 0 64px; }
 .answers :focus-visible { outline-color: var(--cover-ink); }
 .answers h2 { margin: 0 0 6px; font: 800 clamp(48px, 7vw, 84px)/.9 var(--cond); border-bottom: 5px solid var(--cover-ink); padding-bottom: 8px; }
 .answers .ans { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 0 40px; padding-top: 22px; }
@@ -209,7 +198,7 @@ figure { margin: 0; }
   .fig .var { font-size: 30px; }
 }
 @media (max-width: 760px) {
-  .problem, .stratum-row, .editor .inner, .answers .ans { grid-template-columns: 1fr; }
+  .problem, .stratum-row, .answers .ans { grid-template-columns: 1fr; }
   .margin { display: flex; gap: 12px; align-items: baseline; padding: 0 0 10px; }
   .margin .yr { font-size: 34px; }
   .margin .role { margin: 0; }
@@ -218,7 +207,6 @@ figure { margin: 0; }
   .stratum-row .band.logos { flex-direction: row; align-items: center; gap: 14px; min-height: 0; }
   .logos .mipt { width: 96px; } .logos .sk { width: 60px; } .logos .hse { width: 52px; }
   .stratum-row { gap: 12px; }
-  .editor h2 { margin-bottom: 14px; }
   .answers .ans > span { display: none; }
   .rubric { padding-top: 52px; }
   .contents { gap: 4px 20px; }
@@ -241,7 +229,7 @@ figure { margin: 0; }
     </ul>
     <div class="cover-grid">
       <div>
-        <p class="lead">Разрабатываю AI-агентов. В стартапе для стоматологий отвечал за продукт и проверил, как <span class="nw">56 клиник</span> отвечают на заявки. Основал Бизнес-клуб МФТИ и веду практический курс по ИИ.</p>
+        <p class="lead">Разрабатываю ИИ-агентов. Учусь на лучшем бизнес-бакалавриате России — МФТИ × Сколково. Основал Бизнес-клуб МФТИ и веду практические курсы по ИИ.</p>
         <p class="actions">
           <a class="btn solid" href="resume.pdf" download="Шайхутдинов Радмир — резюме.pdf">Скачать резюме, PDF</a>
           <a class="btn line" href="https://t.me/radmirshaikh">Написать в Telegram</a>
@@ -250,7 +238,7 @@ figure { margin: 0; }
       </div>
       <figure class="fig-wrap">
         <svg class="fig" viewBox="0 0 560 520" role="img" aria-labelledby="fig1t">
-<title id="fig1t">Рисунок 1: я — тело, к которому приложены силы. F1, самая длинная, — проекты на AI: Voice AI для стоматологий, AI-агенты, Claude API. F2 — Бизнес-клуб МФТИ: 35 резидентов на сентябрь 2026 года, канал клуба, около 1500 гостей. Снизу опора: бизнес-бакалавриат МФТИ × Сколково с 2024 года, под ним инженерная программа НИУ ВШЭ 2023–2025.</title>
+<title id="fig1t">Схема проектов, Бизнес-клуба МФТИ и учёбы</title>
 <defs>
   <clipPath id="face"><circle cx="280" cy="300" r="66"/></clipPath>
   <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" class="hatch-line"/></pattern>
@@ -272,17 +260,17 @@ figure { margin: 0; }
 <a class="vec leaf f2l" href="#club" style="--d:0.95s;--len:97" aria-label="35 резидентов на сентябрь 2026 года"><line class="shaft" x1="428" y1="171" x2="470.6" y2="100.3" stroke-width="2"/><polygon class="head" points="478.0,88.0 475.8,103.5 465.4,97.2"/><text class="lbl" x="548" y="70" text-anchor="end">35 фаундеров</text></a>
 <a class="vec leaf f2l" href="#club" style="--d:1.0s;--len:90" aria-label="Telegram-канал клуба"><line class="shaft" x1="428" y1="171" x2="391.9" y2="104.6" stroke-width="2"/><polygon class="head" points="385.0,92.0 397.2,101.8 386.6,107.5"/><text class="lbl" x="385" y="74" text-anchor="middle">Канал клуба</text></a>
 <a class="vec leaf f2l" href="#club" style="--d:1.05s;--len:94" aria-label="Около 1500 гостей"><line class="shaft" x1="428" y1="171" x2="506.0" y2="153.2" stroke-width="2"/><polygon class="head" points="520.0,150.0 507.3,159.1 504.6,147.3"/><text class="lbl" x="548" y="176" text-anchor="end">~1500 гостей</text></a>
-<a class="vec f1" href="#voice" style="--d:0.85s;--len:168" aria-label="F1 — проекты на AI"><line class="shaft" x1="231" y1="249" x2="129.2" y2="141.0" stroke-width="4.2"/><polygon class="head" points="116.0,127.0 135.1,135.5 123.3,146.5"/><text class="var" x="170" y="206" text-anchor="end">F₁</text><text class="lbl hub" x="182" y="230" text-anchor="end">проекты на AI</text></a>
-<a class="vec leaf f1l lead" href="#voice" style="--d:1.25s;--len:93" aria-label="Voice AI для стоматологий"><line class="shaft" x1="116" y1="127" x2="60.6" y2="72.4" stroke-width="2.2"/><polygon class="head" points="50.0,62.0 64.9,68.0 56.2,76.9"/><text class="lbl hub" x="18" y="34" text-anchor="start">Voice AI</text><text class="lbl" x="18" y="52" text-anchor="start">для стоматологий</text></a>
-<a class="vec leaf f1l" href="#agents" style="--d:1.3s;--len:95" aria-label="AI-агенты"><line class="shaft" x1="116" y1="127" x2="163.5" y2="61.6" stroke-width="2"/><polygon class="head" points="172.0,50.0 168.4,65.2 158.6,58.1"/><text class="lbl" x="184" y="44" text-anchor="start">AI-агенты</text></a>
-<a class="vec leaf f1l" href="#agents" style="--d:1.35s;--len:90" aria-label="Claude API"><line class="shaft" x1="116" y1="127" x2="42.1" y2="112.7" stroke-width="2"/><polygon class="head" points="28.0,110.0 43.3,106.8 41.0,118.7"/><text class="lbl" x="10" y="136" text-anchor="start">Claude API</text></a>
+<a class="vec f1" href="#tasks" style="--d:0.85s;--len:168" aria-label="F1 — проекты"><line class="shaft" x1="231" y1="249" x2="129.2" y2="141.0" stroke-width="4.2"/><polygon class="head" points="116.0,127.0 135.1,135.5 123.3,146.5"/><text class="var" x="170" y="206" text-anchor="end">F₁</text><text class="lbl hub" x="182" y="230" text-anchor="end">проекты</text></a>
+<a class="vec leaf f1l" href="#ai-course" style="--d:1.25s;--len:93" aria-label="Курс по ИИ"><line class="shaft" x1="116" y1="127" x2="60.6" y2="72.4" stroke-width="2.2"/><polygon class="head" points="50.0,62.0 64.9,68.0 56.2,76.9"/><text class="lbl" x="18" y="48" text-anchor="start">Курс по ИИ</text></a>
+<a class="vec leaf f1l" href="#agents" style="--d:1.3s;--len:95" aria-label="ИИ-агенты"><line class="shaft" x1="116" y1="127" x2="163.5" y2="61.6" stroke-width="2"/><polygon class="head" points="172.0,50.0 168.4,65.2 158.6,58.1"/><text class="lbl" x="184" y="44" text-anchor="start">ИИ-агенты</text></a>
+<a class="vec leaf f1l" href="#consulting" style="--d:1.35s;--len:90" aria-label="Консалтинг для Полистэкса"><line class="shaft" x1="116" y1="127" x2="42.1" y2="112.7" stroke-width="2"/><polygon class="head" points="28.0,110.0 43.3,106.8 41.0,118.7"/><text class="lbl" x="10" y="136" text-anchor="start">Полистэкс</text></a>
 <g class="body">
   <circle class="body-halo" cx="280" cy="300" r="72"/>
   <image href="img/radmir-face.jpg" x="214" y="234" width="132" height="132" clip-path="url(#face)" preserveAspectRatio="xMidYMid slice"/>
   <circle class="body-ring" cx="280" cy="300" r="66"/>
 </g>
 </svg>
-        <figcaption><b>Рис. 1.</b> Силы, которые двигают меня. <i>F</i>₁ — мои проекты на AI-агентах, <i>F</i>₂ — Бизнес-клуб МФТИ, который я основал, |<i>F</i>₁| &gt; |<i>F</i>₂|. <i>N</i> — реакция опоры: моя учёба, бизнес-бакалавриат МФТИ × Сколково, а под ним ВШЭ.</figcaption>
+        <figcaption><b>Рис. 1.</b> <i>F</i>₁ — проекты, <i>F</i>₂ — Бизнес-клуб МФТИ, <i>N</i> — учёба.</figcaption>
       </figure>
     </div>
   </div>
@@ -291,42 +279,26 @@ figure { margin: 0; }
 <main>
   <section class="rubric" id="tasks" aria-labelledby="tasks-h">
     <div class="wrap">
-      <div class="rubric-head"><h2 id="tasks-h">Мои проекты</h2><p>что я запускал, от главного</p></div>
+      <div class="rubric-head"><h2 id="tasks-h">Мои проекты</h2></div>
 
-      <article class="problem" id="voice">
-        <div class="margin"><span class="yr num">2026</span><span class="role">Сооснователь, отвечал за продукт. Старт в июле, проект на паузе</span></div>
+      <article class="problem" id="agents">
+        <div class="margin"><span class="yr num">с 2026</span><span class="role">Python, LLM API</span></div>
         <div>
-          <h3><span class="no">1.</span> Голосовой AI-администратор для стоматологий</h3>
+          <h3><span class="no">1.</span> ИИ-агенты</h3>
           <div class="cols">
-            <div>
-              <p><span class="runin">Задача.</span> Прототип для стоматологий, которым нужно быстро отвечать на входящие звонки и записывать пациентов.</p>
-            </div>
-            <div>
-              <p><span class="runin">Что я сделал.</span> Проверил, как клиники отвечают на заявки с сайтов. Мой агент оставил заявки в <span class="num">56</span> клиниках Москвы. Перезвонили <span class="num">20</span> клиник, из них <span class="num">10</span> — в течение <span class="num">5</span> минут.</p>
-              <ul class="dash">
-                <li>С партнёром собрали прототип на Voximplant. Он отвечает на входящие звонки и записывает на приём.</li>
-              </ul>
-            </div>
+            <p>Сделал себе ассистента в Telegram. Он присылает сводки по почте и календарю, напоминает о сроках и готовит черновики ответов.</p>
+            <p>Собрал <a href="https://github.com/radmirbambo/pitch-coach">pitch-coach</a>. Он разбирает питч и подбирает примеры из реальных презентаций.</p>
           </div>
         </div>
       </article>
 
-      <article class="problem" id="agents">
-        <div class="margin"><span class="yr num">с 2026</span><span class="role">С апреля · Python, LLM API</span></div>
+      <article class="problem" id="consulting">
+        <div class="margin"><span class="yr num">2026</span><span class="role">Консалтинг</span></div>
         <div>
-          <h3><span class="no">2.</span> AI-агенты, которые я написал</h3>
+          <h3><span class="no">2.</span> «Полистэкс»</h3>
           <div class="cols">
-            <div>
-              <p><span class="runin">Проблема.</span> Отдаю агентам повторяющуюся работу — например, собрать сводку на день или проверить, кто из клиник перезвонил.</p>
-            </div>
-            <div>
-              <p><span class="runin">Что я сделал.</span> Три агента для этих задач и разбора питчей.</p>
-              <ol class="parts">
-                <li><i>а)</i> Тайный покупатель для стоматологий — оставляет заявки на сайтах клиник и замеряет время до обратного звонка. На нём я проверил 56 клиник для стартапа.</li>
-                <li><i>б)</i> Личный AI-ассистент в Telegram — присылает сводку по почте и календарю, напоминает о сроках учебных заданий и готовит черновики ответов. Отправку подтверждаю я.</li>
-                <li><i>в)</i> <a href="https://github.com/radmirbambo/pitch-coach">pitch-coach</a> — помогает разобрать питч и находит примеры в реальных питчдеках. На 28 запросах Recall@1 после дообучения вырос с <span class="num">53,6</span>% до <span class="num">64,3</span>%.</li>
-              </ol>
-            </div>
+            <p>Для производителя стройматериалов обновил <a href="https://polisteks.ru/">сайт</a> и карточки в Яндекс Картах и 2ГИС. Добавил поиск по каталогу на телефоне.</p>
+            <p>Разобрал продажи по данным 1С, собрал для команды список клиентов и написал сценарий обзвона.</p>
           </div>
         </div>
       </article>
@@ -365,6 +337,16 @@ figure { margin: 0; }
             <div>
               <p><span class="runin">Что я сделал.</span> Запустил <a href="https://t.me/radmiraiforpeople_bot">практический курс по ИИ</a>. На встречах разбираем задачи участников, в домашней работе участники собирают своего агента.</p>
             </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="problem" id="voice">
+        <div class="margin"><span class="yr num">2026</span><span class="role">Сооснователь · проект на паузе</span></div>
+        <div>
+          <h3><span class="no">5.</span> Голосовой администратор для стоматологий</h3>
+          <div class="cols">
+            <p>С партнёром собрали прототип на Voximplant. Он отвечает на звонки и записывает пациентов на приём.</p>
           </div>
         </div>
       </article>
@@ -502,16 +484,6 @@ figure { margin: 0; }
     </div>
   </section>
 
-  <section class="editor" aria-labelledby="editor-h">
-    <div class="wrap inner">
-      <h2 id="editor-h">Обо мне</h2>
-      <div>
-        <p>Мне близки и бизнес, и разработка. Лучше всего работаю там, где нужно разобраться в задаче, собрать под неё людей и довести её до работающего продукта.</p>
-        <p>Веду <a href="https://t.me/radmirshaikhutdinov">Telegram-канал</a> о предпринимательстве и учёбе.</p>
-        <p class="sign">— Радмир</p>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="answers" id="answers" aria-labelledby="answers-h">
@@ -525,7 +497,7 @@ figure { margin: 0; }
           <a class="btn solid" href="https://t.me/radmirshaikh">@radmirshaikh</a>
           <a class="btn line" href="resume.pdf" download="Шайхутдинов Радмир — резюме.pdf">Скачать резюме, PDF</a>
         </p>
-        <p class="small-links"><a href="mailto:shaikhutdinov.ri@phystech.edu">shaikhutdinov.ri@phystech.edu</a> <a href="mailto:Radmir_Shaykhutdinov@bba.skolkovo.ru">Radmir_Shaykhutdinov@bba.skolkovo.ru</a> <a href="https://github.com/radmirbambo">GitHub</a></p>
+        <p class="small-links"><a href="mailto:shaikhutdinov.ri@phystech.edu">shaikhutdinov.ri@phystech.edu</a> <a href="mailto:Radmir_Shaykhutdinov@bba.skolkovo.ru">Radmir_Shaykhutdinov@bba.skolkovo.ru</a> <a href="https://github.com/radmirbambo">GitHub</a> <a href="https://t.me/radmirshaikhutdinov">Мой канал</a></p>
       </div>
     </div>
   </div>
