@@ -288,7 +288,7 @@ textarea::placeholder { color: var(--muted); }
 .game[data-screen="final"] { justify-content: start; }
 .final { display: grid; gap: 15px; }
 .final-hero .art { height: 144px; }
-.final-hero .emblem { font-size: 71px; }
+.final-hero .art:not(.has-photo) .emblem { font-size: 71px; }
 .final-hero .cover-copy { gap: 8px; padding: 19px 14px; }
 .final-hero h1 { font-size: clamp(2.1rem, 9.2vw, 3rem); }
 .final-hero strong { color: var(--rose); }
@@ -362,3 +362,67 @@ textarea::placeholder { color: var(--muted); }
 }
 
 .game[data-deck="me"] { --tone-a: #a8bfed; --tone-b: #dfbdeb; --tone-c: #eef2ff; --stack: #c1c7eb; }
+
+.art-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+}
+.art.has-photo .art-photo { opacity: 1; }
+.art.has-photo::before, .art.has-photo .spark { display: none; }
+.art.has-photo::after {
+  inset: 0;
+  width: auto;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, #dc89431a, #6c34282b);
+  z-index: 0;
+  pointer-events: none;
+}
+.art.has-photo .emblem {
+  position: absolute;
+  z-index: 1;
+  right: 12px;
+  bottom: 12px;
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  background: #fffaf6eb;
+  filter: none;
+  font-size: 19px;
+  transform: none;
+}
+.photo-credits {
+  color: var(--muted);
+  font-size: .8rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.photo-credits a { color: inherit; text-underline-offset: 2px; }
+.photo-credits > a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; }
+.photo-credits ul { margin: 6px 0 0; padding-inline-start: 19px; text-align: left; }
+.photo-credits li + li { margin-top: 6px; }
+.sound-toggle {
+  position: fixed;
+  z-index: 4;
+  top: max(9px, env(safe-area-inset-top));
+  right: max(9px, env(safe-area-inset-right));
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 19px;
+  box-shadow: 0 4px 14px #7b355219;
+}

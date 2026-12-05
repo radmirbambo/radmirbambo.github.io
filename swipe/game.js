@@ -86,11 +86,175 @@ function backRow() {
   return row;
 }
 
-function art(emoji, variant) {
+const SOUND_KEY = "swipe-me.sound.v1";
+const MUSIC_VOLUME = 0.35;
+const music = document.querySelector("#music");
+let audioContext;
+let musicGain;
+let soundEnabled = true;
+try {
+  soundEnabled = localStorage.getItem(SOUND_KEY) !== "off";
+} catch {
+  // Keep the current preference when storage is unavailable.
+}
+
+const soundButton = button("", "sound-toggle emoji", () => {
+  soundEnabled = music.paused;
+  if (soundEnabled) {
+    playMusic();
+  } else {
+    music.pause();
+  }
+  try {
+    localStorage.setItem(SOUND_KEY, soundEnabled ? "on" : "off");
+  } catch {
+    // Keep the current preference when storage is unavailable.
+  }
+  updateSoundButton();
+});
+document.body.append(soundButton);
+music.addEventListener("playing", updateSoundButton);
+music.addEventListener("pause", updateSoundButton);
+updateSoundButton();
+
+function updateSoundButton() {
+  const playing = soundEnabled && !music.paused;
+  soundButton.textContent = playing ? "🔊" : "🔇";
+  soundButton.setAttribute("aria-label", playing ? "Выключить музыку" : "Включить музыку");
+}
+
+function playMusic() {
+  if (!soundEnabled || !music.paused) return;
+  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  if (AudioContext) {
+    if (!audioContext) {
+      audioContext = new AudioContext();
+      musicGain = audioContext.createGain();
+      audioContext.createMediaElementSource(music).connect(musicGain).connect(audioContext.destination);
+    }
+    musicGain.gain.cancelScheduledValues(audioContext.currentTime);
+    musicGain.gain.setValueAtTime(0, audioContext.currentTime);
+    audioContext.resume().catch(updateSoundButton);
+  } else {
+    music.volume = MUSIC_VOLUME;
+  }
+
+  // Call play while the tap still grants permission on iOS.
+  music.play().then(() => {
+    if (musicGain && soundEnabled && !music.paused) {
+      musicGain.gain.linearRampToValueAtTime(MUSIC_VOLUME, audioContext.currentTime + 1.4);
+    }
+    updateSoundButton();
+  }).catch(updateSoundButton);
+}
+
+let preloadedPhotos = new Map();
+
+function cardImage(deck, index) {
+  return `img/${deck.id}-${index + 1}.webp`;
+}
+
+function preloadCards(index) {
+  const upcoming = steps.slice(index).filter(({ kind }) => kind === "card").slice(0, 3);
+  const nextPhotos = new Map();
+  upcoming.forEach(({ deck, cardIndex }) => {
+    const path = cardImage(deck, cardIndex);
+    const image = preloadedPhotos.get(path) || new Image();
+    if (!image.src) image.src = path;
+    nextPhotos.set(path, image);
+  });
+  preloadedPhotos = nextPhotos;
+}
+
+function creditLicenseUrl(license) {
+  const cc = /^CC (BY(?:-SA)?) (\d+\.\d+)$/i.exec(license);
+  if (cc) return `https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/`;
+  if (/^CC0(?: 1\.0)?$/i.test(license)) return "https://creativecommons.org/publicdomain/zero/1.0/";
+  if (license === "Unsplash License") return "https://unsplash.com/license";
+  if (license === "Pexels License") return "https://www.pexels.com/license/";
+}
+
+function creditLink(label, url) {
+  if (typeof url !== "string" || !/^https?:\/\//i.test(url)) return node("span", "", label);
+  const link = node("a", "", label);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
+async function loadPhotoCredits(list) {
+  const response = await fetch("credits.json");
+  if (!response.ok) throw new Error("Cannot load photo credits");
+  const { photoFiles = [] } = await response.json();
+  const groups = await Promise.all(photoFiles.map(async (file) => {
+    try {
+      const group = await fetch(file);
+      return group.ok ? await group.json() : null;
+    } catch {
+      return null;
+    }
+  }));
+  for (const group of groups) {
+    const entries = Array.isArray(group) ? group : group?.photos || [];
+    for (const credit of entries) {
+      const title = credit.title || credit.file || credit.img || credit.path || credit.asset;
+      if (!title || !credit.license) continue;
+      const line = node("li");
+      const license = credit.license.split(/\s*\(|\s+·\s+/)[0];
+      line.append(creditLink(title, credit.sourceUrl || credit.source_url || credit.url || credit.source),
+        document.createTextNode(" · " + (credit.author || credit.creator || "Автор не указан") + " · "),
+        creditLink(license, credit.licenseUrl || credit.license_url || creditLicenseUrl(license)),
+        document.createTextNode(" · " + (credit.modifications || "кадрировано и сжато")));
+      list.append(line);
+    }
+  }
+  if (!list.childElementCount) list.append(node("li", "", "Авторы фотографий пока не указаны"));
+}
+
+function photoCredits() {
+  const footer = node("div", "photo-credits");
+  const link = node("a", "", "Фото");
+  const list = node("ul");
+  list.id = "photo-credits";
+  list.hidden = true;
+  link.href = "#photo-credits";
+  link.setAttribute("aria-controls", list.id);
+  link.setAttribute("aria-expanded", "false");
+  let loading;
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    list.hidden = !list.hidden;
+    link.setAttribute("aria-expanded", String(!list.hidden));
+    if (list.hidden) return;
+    if (!loading) {
+      list.setAttribute("aria-busy", "true");
+      loading = loadPhotoCredits(list)
+        .catch(() => list.replaceChildren(node("li", "", "Не удалось загрузить авторов фотографий")))
+        .finally(() => list.removeAttribute("aria-busy"));
+    }
+    loading.then(() => {
+      if (!list.hidden && footer.isConnected) link.scrollIntoView({ block: "start" });
+    });
+  });
+  footer.append(link, list);
+  return footer;
+}
+
+function art(emoji, variant, path) {
   const element = node("div", "art art--" + variant);
   element.setAttribute("aria-hidden", "true");
   element.append(node("span", "spark"), node("span", "spark"),
     node("div", "emoji emblem", emoji));
+  if (path) {
+    const image = node("img", "art-photo");
+    image.alt = "";
+    image.draggable = false;
+    image.addEventListener("load", () => element.classList.add("has-photo"), { once: true });
+    image.addEventListener("error", () => image.remove(), { once: true });
+    image.src = path;
+    element.prepend(image);
+  }
   return element;
 }
 
@@ -108,13 +272,13 @@ function track(deckIndex) {
   return bar;
 }
 
-function cover({ title, emoji, variant, body, label, deckIndex }) {
+function cover({ title, emoji, variant, photo, body, label, deckIndex, action = next }) {
   const section = screen(title, "centered");
   const panel = node("div", "panel");
   const copy = node("div", "cover-copy");
   copy.append(node("h1", variant === "intro" ? "intro-title" : "", title), ...body,
-    button(label, "primary", next));
-  panel.append(art(emoji, variant), copy);
+    button(label, "primary", action));
+  panel.append(art(emoji, variant, photo), copy);
   if (deckIndex !== undefined) section.append(deckProgress(deckIndex), track(deckIndex));
   section.append(panel);
   if (previousCard() >= 0) section.append(backRow());
@@ -124,14 +288,15 @@ function cover({ title, emoji, variant, body, label, deckIndex }) {
 function introScreen() {
   const { title, text, hint, button: label } = content.intro;
   return cover({
-    title, emoji: "💌", variant: "intro", label,
+    title, emoji: "💌", variant: "intro", photo: "img/intro.webp", label,
+    action: () => { playMusic(); next(); },
     body: [node("p", "", text), node("p", "hint", hint)],
   });
 }
 
 function deckScreen({ deck, deckIndex }) {
   return cover({
-    title: deck.title, emoji: deck.emoji, variant: "deck", label: "Начать колоду", deckIndex,
+    title: deck.title, emoji: deck.emoji, variant: "deck", photo: `img/cover-${deck.id}.webp`, label: "Начать колоду", deckIndex,
     body: deck.subtitle ? [node("p", "", deck.subtitle)] : [],
   });
 }
@@ -149,7 +314,7 @@ function cardScreen(step) {
   if (upcoming) {
     const behind = node("div", "panel card behind");
     behind.setAttribute("aria-hidden", "true");
-    behind.append(art(upcoming.emoji, "card"));
+    behind.append(art(upcoming.emoji, "card", cardImage(deck, cardIndex + 1)));
     stack.append(behind);
   }
   const current = node("article", "panel card current");
@@ -166,7 +331,7 @@ function cardScreen(step) {
   copy.append(node("p", "", card.caption));
   const stamp = node("div", "stamp");
   stamp.setAttribute("aria-hidden", "true");
-  current.append(art(card.emoji, "card"), copy, stamp);
+  current.append(art(card.emoji, "card", cardImage(deck, cardIndex)), copy, stamp);
   stack.append(current);
 
   const controls = node("div", "votes");
@@ -460,7 +625,7 @@ function finalScreen() {
   const result = summary();
   const message = messageFor(result);
   const hero = node("div", "panel final-hero centered");
-  const graphic = art("💘", "final");
+  const graphic = art("💘", "final", "img/intro.webp");
   graphic.append(hearts());
   const copy = node("div", "cover-copy");
   copy.append(node("h1", "", content.final.title), node("strong", "", content.final.subtitle),
@@ -514,7 +679,7 @@ function finalScreen() {
     state = freshState();
     go(0);
   }));
-  section.append(replies, footer);
+  section.append(replies, footer, photoCredits());
   return section;
 }
 
@@ -528,6 +693,7 @@ function render(focusTitle = false) {
   app.dataset.screen = step.kind;
   app.dataset.deck = step.deck?.id || "";
   app.replaceChildren(screens[step.kind](step));
+  preloadCards(state.step);
   if (focusTitle) {
     const title = app.querySelector(step.kind === "card" ? "article .card-copy h2" : "h1");
     title.tabIndex = -1;

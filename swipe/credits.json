@@ -1,0 +1,23 @@
+{
+  "music": {
+    "file": "audio/childhood.mp3",
+    "title": "Childhood",
+    "author": "Holizna",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://opengameart.org/content/chillout-instrumentals-collection",
+    "changes": "MP3 re-encode and short fades at the loop boundary"
+  },
+  "photoFiles": [
+    "credits/covers.json",
+    "credits/flags.json",
+    "credits/food.json",
+    "credits/fun.json",
+    "credits/gifts.json",
+    "credits/love.json",
+    "credits/me.json",
+    "credits/small.json",
+    "credits/time.json",
+    "credits/vibe.json"
+  ]
+}

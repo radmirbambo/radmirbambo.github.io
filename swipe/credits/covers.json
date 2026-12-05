@@ -1,0 +1,74 @@
+[
+  {
+    "file": "img/intro.webp",
+    "title": "Вступление",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Goum_%C3%A0_Moscou_la_nuit.jpg",
+    "author": "AlineRockstud68",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modifications": "Центральный кроп, уменьшение, лёгкое сглаживание и перекодирование в WebP"
+  },
+  {
+    "file": "img/cover-fun.webp",
+    "title": "Развлечения",
+    "source": "https://unsplash.com/photos/a-person-sitting-in-a-chair-with-a-red-bag-of-food-F1ImAFbMKu4",
+    "author": "Jakub Żerdzicki",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-time.webp",
+    "title": "Провести время",
+    "source": "https://unsplash.com/photos/two-people-walk-on-a-path-lined-with-glowing-lights-VanlgTCaPJw",
+    "author": "Bhanu Singh",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-me.webp",
+    "title": "Мэтч с моими мирами",
+    "source": "https://unsplash.com/photos/a-video-game-controller-sitting-on-top-of-a-wooden-table-iwyC-B9Gcrg",
+    "author": "Padraig Treanor",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-food.webp",
+    "title": "Еда",
+    "source": "https://unsplash.com/photos/a-plate-of-spaghetti-and-a-glass-of-wine-mEdPYOvtvHs",
+    "author": "Roger Ce",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-vibe.webp",
+    "title": "Вайб свидания",
+    "source": "https://unsplash.com/photos/a-candle-on-a-table-5Hmmadtt-tc",
+    "author": "Yosuke Ota",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-love.webp",
+    "title": "Язык любви",
+    "source": "https://unsplash.com/photos/woman-and-man-holding-hands-4KlDZK1xWqw",
+    "author": "Scott Broome",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-small.webp",
+    "title": "Мелочи, которые радуют",
+    "source": "https://unsplash.com/photos/a-cup-of-coffee-next-to-a-bunch-of-red-tulips-MUA8c3bifAc",
+    "author": "Catia Climovich",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-gifts.webp",
+    "title": "Подарки",
+    "source": "https://unsplash.com/photos/hand-holding-small-brown-paper-package-zYPixh1jN9w",
+    "author": "Liana S",
+    "license": "Unsplash License"
+  },
+  {
+    "file": "img/cover-flags.webp",
+    "title": "Это бесит?",
+    "source": "https://unsplash.com/photos/a-red-and-white-decoration-hanging-from-a-ceiling-rqpVx9AoRFo",
+    "author": "Richard Bell",
+    "license": "Unsplash License"
+  }
+]
