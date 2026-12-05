@@ -1,0 +1,744 @@
+{
+  "name": "Арина",
+  "from": "Радмир",
+  "fromGenitive": "Радмира",
+  "intro": {
+    "title": "Арина, а как у тебя?",
+    "text": "Мне интересно, что тебя смешит, куда тебя тянет и какой десерт я рискую заказать себе только наполовину.",
+    "hint": "Влево, если мимо. Вправо, если нравится. Вверх, если прям твоё. В каждой колоде я подписал жесты.",
+    "button": "Начать игру"
+  },
+  "decks": [
+    {
+      "id": "table",
+      "title": "Что закажем?",
+      "emoji": "🍴",
+      "photoQuery": "cafe breakfast table",
+      "labels": {
+        "left": "Я пас",
+        "right": "Возьму",
+        "up": "Закажу ещё"
+      },
+      "cards": [
+        {
+          "emoji": "🥐",
+          "title": "Круассан с миндалём",
+          "caption": "Я делю пополам. Тебе достаётся половина с начинкой или с хрустящим краем?",
+          "photoQuery": "almond croissant pastry",
+          "img": "img/table-1.webp"
+        },
+        {
+          "emoji": "🍜",
+          "title": "Острый рамен",
+          "caption": "Я заранее закажу воды. Какой уровень остроты у тебя считается нормальным?",
+          "photoQuery": "spicy ramen bowl",
+          "img": "img/table-2.webp"
+        },
+        {
+          "emoji": "🥟",
+          "title": "Хинкали",
+          "caption": "Я уже считаю, сколько штук взять. Сколько записывать тебе?",
+          "photoQuery": "khinkali dumplings plate",
+          "img": "img/table-3.webp"
+        },
+        {
+          "emoji": "🍳",
+          "title": "Завтрак на ужин",
+          "caption": "Я бы пожарил яичницу и поджарил хлеб. Желток оставить жидким?",
+          "photoQuery": "fried eggs toast",
+          "img": "img/table-4.webp"
+        },
+        {
+          "emoji": "🍕",
+          "title": "Пицца с грушей",
+          "caption": "Я готов защищать грушу с горгонзолой. Ты на чьей стороне?",
+          "photoQuery": "pear gorgonzola pizza",
+          "img": "img/table-5.webp"
+        },
+        {
+          "emoji": "🍦",
+          "title": "Фисташковое мороженое",
+          "caption": "Я бы взял в вафельном рожке. У тебя есть вкус, которому фисташка проиграет?",
+          "photoQuery": "pistachio ice cream",
+          "img": "img/table-6.webp"
+        },
+        {
+          "emoji": "🍅",
+          "title": "Помидоры с солью",
+          "caption": "Я нарежу прямо на доске. Хлебом соберём сок?",
+          "photoQuery": "sliced tomatoes board",
+          "img": "img/table-7.webp"
+        },
+        {
+          "emoji": "🍟",
+          "title": "Картошка фри",
+          "caption": "Я возьму одну порцию на двоих. Сразу брать вторую или рискнём?",
+          "photoQuery": "french fries basket",
+          "img": "img/table-8.webp"
+        },
+        {
+          "emoji": "🍰",
+          "title": "Медовик",
+          "caption": "Я люблю, когда коржи уже пропитались. Ты попросишь одну вилку или две?",
+          "photoQuery": "honey cake slice",
+          "img": "img/table-9.webp"
+        },
+        {
+          "emoji": "☕",
+          "title": "Какао с маршмеллоу",
+          "caption": "Я всегда жду, пока верхние маршмеллоу растают. Ты их вылавливаешь?",
+          "photoQuery": "hot cocoa marshmallows",
+          "img": "img/table-10.webp"
+        },
+        {
+          "emoji": "🍣",
+          "title": "Роллы на полу",
+          "caption": "Я расстелю плед посреди комнаты. Имбирь тебе отложить?",
+          "photoQuery": "sushi rolls platter",
+          "img": "img/table-11.webp"
+        },
+        {
+          "emoji": "🍓",
+          "title": "Клубника с рынка",
+          "caption": "Я бы съел самую кривую ягоду первой. Ты выбираешь по виду или по запаху?",
+          "photoQuery": "strawberry market basket",
+          "img": "img/table-12.webp"
+        }
+      ],
+      "img": "img/cover-table.webp"
+    },
+    {
+      "id": "weekend",
+      "title": "Свободная суббота",
+      "emoji": "🪁",
+      "photoQuery": "sunny park picnic",
+      "labels": {
+        "left": "Пропущу",
+        "right": "Я за",
+        "up": "Когда идём?"
+      },
+      "cards": [
+        {
+          "emoji": "🎳",
+          "title": "Боулинг",
+          "caption": "Я буду радоваться даже одному сбитому кеглю. Тебе важен счёт?",
+          "photoQuery": "bowling alley pins",
+          "img": "img/weekend-1.webp"
+        },
+        {
+          "emoji": "🏺",
+          "title": "Керамика вдвоём",
+          "caption": "Я слеплю кривую кружку. Ты бы пила из неё чай?",
+          "photoQuery": "pottery wheel hands",
+          "img": "img/weekend-2.webp"
+        },
+        {
+          "emoji": "🎞️",
+          "title": "Утренний сеанс",
+          "caption": "Я возьму попкорн хоть в десять утра. Что поставим в расписание?",
+          "photoQuery": "empty cinema seats",
+          "img": "img/weekend-3.webp"
+        },
+        {
+          "emoji": "🛍️",
+          "title": "Блошиный рынок",
+          "caption": "Я, скорее всего, зависну у старых открыток. К какому прилавку тебя потянет?",
+          "photoQuery": "flea market stalls",
+          "img": "img/weekend-4.webp"
+        },
+        {
+          "emoji": "🚲",
+          "title": "Велосипеды в парке",
+          "caption": "Я голосую за темп, при котором ещё можно разговаривать. Тебе подходит?",
+          "photoQuery": "bicycles park path",
+          "img": "img/weekend-5.webp"
+        },
+        {
+          "emoji": "🧩",
+          "title": "Пазл на тысячу деталей",
+          "caption": "Я первым делом соберу рамку. Ты тоже начинаешь с углов?",
+          "photoQuery": "jigsaw puzzle table",
+          "img": "img/weekend-6.webp"
+        },
+        {
+          "emoji": "🎤",
+          "title": "Караоке",
+          "caption": "Я готов взять второй куплет. Какую песню ты бы поставила первой?",
+          "photoQuery": "karaoke microphone stage",
+          "img": "img/weekend-7.webp"
+        },
+        {
+          "emoji": "🪴",
+          "title": "Прогулка по оранжерее",
+          "caption": "Я буду искать растение с самым смешным названием. Ты со мной?",
+          "photoQuery": "botanical greenhouse interior",
+          "img": "img/weekend-8.webp"
+        },
+        {
+          "emoji": "🧺",
+          "title": "Пикник у воды",
+          "caption": "Я возьму термос и плед. Ноги в воду опускаем?",
+          "photoQuery": "riverside picnic blanket",
+          "img": "img/weekend-9.webp"
+        },
+        {
+          "emoji": "🎲",
+          "title": "Настолка на двоих",
+          "caption": "Я заподозрю подвох, если ты слишком спокойно тянешь карту. Любишь блефовать?",
+          "photoQuery": "board game table",
+          "img": "img/weekend-10.webp"
+        },
+        {
+          "emoji": "🎭",
+          "title": "Спектакль в маленьком зале",
+          "caption": "Я возьму места близко к сцене. Тебе нравится видеть лица актёров?",
+          "photoQuery": "small theatre stage",
+          "img": "img/weekend-11.webp"
+        },
+        {
+          "emoji": "📚",
+          "title": "Час в книжном",
+          "caption": "Я предложу выбрать друг другу по книге. Ты сначала смотришь на обложку или читаешь первую страницу?",
+          "photoQuery": "bookstore shelves aisle",
+          "img": "img/weekend-12.webp"
+        }
+      ],
+      "img": "img/cover-weekend.webp"
+    },
+    {
+      "id": "care",
+      "title": "От чего теплее",
+      "emoji": "💌",
+      "photoQuery": "handwritten note envelope",
+      "labels": {
+        "left": "Мимо",
+        "right": "Мне приятно",
+        "up": "Прямо в сердце"
+      },
+      "pickOne": {
+        "title": "Какой жест ты запомнишь?",
+        "text": "Выбери один. Мне интересно, какая мелочь трогает тебя сильнее всего."
+      },
+      "cards": [
+        {
+          "emoji": "🧣",
+          "title": "Шарф на двоих",
+          "caption": "Я бы поделился шарфом, если мы оба недооценили ветер. Тебе такое мило?",
+          "photoQuery": "couple wool scarf",
+          "img": "img/care-1.webp"
+        },
+        {
+          "emoji": "📝",
+          "title": "Записка в кармане",
+          "caption": "Я бы сунул тебе записку с шуткой, понятной только нам.",
+          "photoQuery": "folded handwritten note"
+        },
+        {
+          "emoji": "🫖",
+          "title": "Твой чай без уточнений",
+          "caption": "Я хочу запомнить, сколько лимона класть в твою кружку.",
+          "photoQuery": "lemon tea mug",
+          "img": "img/care-3.webp"
+        },
+        {
+          "emoji": "📞",
+          "title": "Вечерний звонок",
+          "caption": "Я бы позвонил спросить, чем закончилась история, которую ты начала утром.",
+          "photoQuery": "phone bedside lamp",
+          "img": "img/care-4.webp"
+        },
+        {
+          "emoji": "🌷",
+          "title": "Один тюльпан",
+          "caption": "Я бы принёс один в обычный вторник. Какого цвета?",
+          "photoQuery": "single tulip flower",
+          "img": "img/care-5.webp"
+        },
+        {
+          "emoji": "🎵",
+          "title": "Песня в сообщении",
+          "caption": "Я бы прислал трек и написал, на какой секунде подумал о тебе.",
+          "photoQuery": "headphones smartphone music",
+          "img": "img/care-6.webp"
+        },
+        {
+          "emoji": "🧁",
+          "title": "Оставленный кусочек",
+          "caption": "Я бы спрятал для тебя последнюю шоколадную трубочку. Спрятать хорошо?",
+          "photoQuery": "chocolate wafer rolls",
+          "img": "img/care-7.webp"
+        },
+        {
+          "emoji": "🫂",
+          "title": "Объятие после тяжёлого дня",
+          "caption": "Я бы сначала спросил, можно ли обнять. Помогает, когда слов пока нет?",
+          "photoQuery": "friends hugging outdoors",
+          "img": "img/care-8.webp"
+        },
+        {
+          "emoji": "📷",
+          "title": "Кадр, где ты смеёшься",
+          "caption": "Я бы отправил тебе тот, где камера чуть дрогнула от моего смеха.",
+          "photoQuery": "candid laughing friends",
+          "img": "img/care-9.webp"
+        },
+        {
+          "emoji": "☔",
+          "title": "Встретить под дождём",
+          "caption": "Я бы подошёл с зонтом к выходу из метро. Под одним поместимся?",
+          "photoQuery": "umbrella rainy street",
+          "img": "img/care-10.webp"
+        },
+        {
+          "emoji": "🎟️",
+          "title": "Билет на то самое",
+          "caption": "Я бы запомнил название выставки, которую ты упомянула вскользь.",
+          "photoQuery": "museum admission ticket",
+          "img": "img/care-11.webp"
+        },
+        {
+          "emoji": "🌙",
+          "title": "Тишина рядом",
+          "caption": "Я бы сел рядом с книгой. В такой вечер тебе хочется компании?",
+          "photoQuery": "two armchairs reading",
+          "img": "img/care-12.webp"
+        }
+      ],
+      "img": "img/cover-care.webp"
+    },
+    {
+      "id": "memories",
+      "title": "Флешбэки",
+      "emoji": "📼",
+      "photoQuery": "vintage childhood toys",
+      "labels": {
+        "left": "Не цепляет",
+        "right": "Знакомое чувство",
+        "up": "Хочу на минутку туда"
+      },
+      "cards": [
+        {
+          "emoji": "🫧",
+          "title": "Мыльные пузыри",
+          "caption": "Я бы до сих пор пытался выдуть один размером с голову. Ты бы ловила или пускала?",
+          "photoQuery": "soap bubbles playground",
+          "img": "img/memories-1.webp"
+        },
+        {
+          "emoji": "📀",
+          "title": "Любимый мультфильм на диске",
+          "caption": "Я помню, как меню могло играть по кругу. Какую заставку ты бы узнала сразу?",
+          "photoQuery": "dvd player television",
+          "img": "img/memories-2.webp"
+        },
+        {
+          "emoji": "🍞",
+          "title": "Горбушка по дороге домой",
+          "caption": "Я бы отломил уголок ещё у булочной. Тебе досталась бы хрустящая сторона.",
+          "photoQuery": "crusty bread loaf",
+          "img": "img/memories-3.webp"
+        },
+        {
+          "emoji": "🧸",
+          "title": "Игрушка с именем",
+          "caption": "Мне интересно, какое имя ты бы дала плюшевому медведю сегодня.",
+          "photoQuery": "worn teddy bear",
+          "img": "img/memories-4.webp"
+        },
+        {
+          "emoji": "⛸️",
+          "title": "Первый лёд на лужах",
+          "caption": "Я бы наступил ради хруста. Тебе тоже сложно пройти мимо?",
+          "photoQuery": "frozen puddle ice",
+          "img": "img/memories-5.webp"
+        },
+        {
+          "emoji": "🎄",
+          "title": "Гирлянда в темноте",
+          "caption": "Я бы выключил верхний свет и оставил только огоньки. Тебе ближе тёплые или разноцветные?",
+          "photoQuery": "christmas lights window",
+          "img": "img/memories-6.webp"
+        },
+        {
+          "emoji": "🛝",
+          "title": "Качели до темноты",
+          "caption": "Я бы остался ещё на пару минут. Любишь раскачаться повыше?",
+          "photoQuery": "playground swings dusk",
+          "img": "img/memories-7.webp"
+        },
+        {
+          "emoji": "🃏",
+          "title": "Карты в поезде",
+          "caption": "Я бы разложил колоду на столике под стук колёс. Во что сыграем?",
+          "photoQuery": "playing cards table",
+          "img": "img/memories-8.webp"
+        },
+        {
+          "emoji": "🍬",
+          "title": "Карамель с фантиком",
+          "caption": "Я бы начал со вкуса, который труднее всего найти сейчас. Какой это у тебя?",
+          "photoQuery": "wrapped hard candy",
+          "img": "img/memories-9.webp"
+        },
+        {
+          "emoji": "📖",
+          "title": "Книга под одеялом",
+          "caption": "Я бы оставил фонарик включённым ещё на главу. Какая книга так затягивает?",
+          "photoQuery": "flashlight open book",
+          "img": "img/memories-10.webp"
+        },
+        {
+          "emoji": "🎒",
+          "title": "Новая тетрадь",
+          "caption": "Я бы долго выбирал, чем заполнить первую страницу. Ты начинаешь аккуратно или сразу пишешь как есть?",
+          "photoQuery": "blank notebook pencil",
+          "img": "img/memories-11.webp"
+        },
+        {
+          "emoji": "🪁",
+          "title": "Бег с воздушным змеем",
+          "caption": "Я бы взял того, что с длинным хвостом. Ты берёшь катушку или запускаешь?",
+          "photoQuery": "kite windy field",
+          "img": "img/memories-12.webp"
+        }
+      ],
+      "img": "img/cover-memories.webp"
+    },
+    {
+      "id": "travel",
+      "title": "Куда бы сорваться",
+      "emoji": "🚆",
+      "photoQuery": "train mountain landscape",
+      "labels": {
+        "left": "Не тянет",
+        "right": "Я бы съездила",
+        "up": "Пакую чемодан"
+      },
+      "cards": [
+        {
+          "emoji": "🌉",
+          "title": "Белая ночь в Петербурге",
+          "caption": "Я бы пошёл к Неве после полуночи. Ты гуляешь до утра или сдаёшься к двум?",
+          "photoQuery": "Neva white night",
+          "place": "Санкт-Петербург",
+          "img": "img/travel-1.webp"
+        },
+        {
+          "emoji": "🧊",
+          "title": "Прозрачный лёд Байкала",
+          "caption": "Я бы присел разглядеть пузырьки подо льдом. Сколько минут до первого «пойдём греться»?",
+          "photoQuery": "Baikal frozen lake",
+          "place": "Байкал",
+          "img": "img/travel-2.webp"
+        },
+        {
+          "emoji": "🍵",
+          "title": "Чай над Босфором",
+          "caption": "Я бы взял симит к чаю на пароме. Ты выбираешь палубу с ветром или место внутри?",
+          "photoQuery": "Bosphorus passenger ferry",
+          "place": "Стамбул",
+          "img": "img/travel-3.webp"
+        },
+        {
+          "emoji": "🏔️",
+          "title": "Туман в горах",
+          "caption": "Я бы вышел с термосом смотреть, как из облаков появляются вершины.",
+          "photoQuery": "mountains morning fog",
+          "img": "img/travel-4.webp"
+        },
+        {
+          "emoji": "🗼",
+          "title": "Завтрак на парижском тротуаре",
+          "caption": "Я бы занял столик лицом к улице. Ты любишь наблюдать за прохожими?",
+          "photoQuery": "Paris cafe terrace",
+          "place": "Париж",
+          "img": "img/travel-5.webp"
+        },
+        {
+          "emoji": "🌊",
+          "title": "Балтика в свитере",
+          "caption": "Я бы гулял вдоль воды, пока ветер не выдует все мысли. Ты бы пошла босиком?",
+          "photoQuery": "Baltic sandy beach",
+          "place": "Балтийское море",
+          "img": "img/travel-6.webp"
+        },
+        {
+          "emoji": "🚂",
+          "title": "Верхняя полка ночного поезда",
+          "caption": "Я бы взял чай в подстаканнике. Ты спишь под стук колёс или смотришь в окно?",
+          "photoQuery": "sleeper train compartment",
+          "img": "img/travel-7.webp"
+        },
+        {
+          "emoji": "🏡",
+          "title": "Домик без соседей",
+          "caption": "Я бы растопил печь и достал карты. Что ты возьмёшь на два дня в лесу?",
+          "photoQuery": "wooden forest cabin",
+          "img": "img/travel-8.webp"
+        },
+        {
+          "emoji": "🛶",
+          "title": "Озеро на рассвете",
+          "caption": "Я бы сел за вёсла. Ты бы взяла второе или доверила бы мне курс?",
+          "photoQuery": "rowboat sunrise lake",
+          "img": "img/travel-9.webp"
+        },
+        {
+          "emoji": "🌋",
+          "title": "Чёрный пляж Исландии",
+          "caption": "Я бы выбрал день, когда облака висят низко. Тебя тянет к таким пейзажам?",
+          "photoQuery": "Reynisfjara black beach",
+          "place": "Рейнисфьяра, Исландия",
+          "img": "img/travel-10.webp"
+        },
+        {
+          "emoji": "🚌",
+          "title": "Последняя остановка",
+          "caption": "Я бы сел в автобус до незнакомого городка. Что ищем по приезде?",
+          "photoQuery": "small town bus",
+          "img": "img/travel-11.webp"
+        },
+        {
+          "emoji": "✨",
+          "title": "Ночь под звёздами",
+          "caption": "Я бы лёг на плед и считал спутники. Ты бы искала созвездия?",
+          "photoQuery": "stars night campsite",
+          "img": "img/travel-12.webp"
+        }
+      ],
+      "img": "img/cover-travel.webp"
+    },
+    {
+      "id": "little-joys",
+      "title": "Мелочи, которые радуют",
+      "emoji": "🍃",
+      "photoQuery": "sunlight window morning",
+      "labels": {
+        "left": "Равнодушно",
+        "right": "Люблю",
+        "up": "Могу ловить это часами"
+      },
+      "cards": [
+        {
+          "emoji": "🌧️",
+          "title": "Дождь по подоконнику",
+          "caption": "Я бы приоткрыл окно на пару сантиметров. Тебе под этот звук легче уснуть или думать?",
+          "photoQuery": "raindrops window glass",
+          "img": "img/little-joys-1.webp"
+        },
+        {
+          "emoji": "🧺",
+          "title": "Чистое постельное бельё",
+          "caption": "Я бы лёг на прохладную сторону подушки. Ты тоже её переворачиваешь?",
+          "photoQuery": "fresh white bedding",
+          "img": "img/little-joys-2.webp"
+        },
+        {
+          "emoji": "🕯️",
+          "title": "Запах задутой свечи",
+          "caption": "Я всегда задерживаюсь на секунду, пока тянется дымок. Тебе нравится этот запах?",
+          "photoQuery": "extinguished candle smoke",
+          "img": "img/little-joys-3.webp"
+        },
+        {
+          "emoji": "🌿",
+          "title": "Мята между пальцами",
+          "caption": "Я бы растёр листик просто ради запаха. Что тебе нравится нюхать летом?",
+          "photoQuery": "fresh mint leaves",
+          "img": "img/little-joys-4.webp"
+        },
+        {
+          "emoji": "🌅",
+          "title": "Свет на стене перед закатом",
+          "caption": "Я бы отложил телефон и досмотрел, пока пятно света не исчезнет.",
+          "photoQuery": "sunset light wall",
+          "img": "img/little-joys-5.webp"
+        },
+        {
+          "emoji": "🧦",
+          "title": "Носки с батареи",
+          "caption": "Я бы надел их сразу после прогулки. У тебя есть такой зимний ритуал?",
+          "photoQuery": "socks radiator winter"
+        },
+        {
+          "emoji": "🫙",
+          "title": "Хлопок крышки на банке",
+          "caption": "Я иногда держу ухо поближе ради этого звука. Понимаешь меня?",
+          "photoQuery": "glass jar lid",
+          "img": "img/little-joys-7.webp"
+        },
+        {
+          "emoji": "🎧",
+          "title": "Музыка по пути домой",
+          "caption": "Я бы прошёл лишний квартал, чтобы дослушать. Из-за какой песни ты бы свернула?",
+          "photoQuery": "headphones evening walk",
+          "img": "img/little-joys-8.webp"
+        },
+        {
+          "emoji": "✏️",
+          "title": "Свежезаточенный карандаш",
+          "caption": "Я бы черкнул на бумаге просто ради первой линии. Тебе нравится этот деревянный запах?",
+          "photoQuery": "sharpened pencil shavings",
+          "img": "img/little-joys-9.webp"
+        },
+        {
+          "emoji": "❄️",
+          "title": "Первый след на снегу",
+          "caption": "Я бы свернул с тропинки ради одного хруста. Ты бы пошла по целине?",
+          "photoQuery": "footprints fresh snow",
+          "img": "img/little-joys-10.webp"
+        },
+        {
+          "emoji": "🫖",
+          "title": "Пар над кружкой",
+          "caption": "Я бы грел пальцы о керамику. За чем тянешься, когда дома зябко?",
+          "photoQuery": "steaming ceramic mug",
+          "img": "img/little-joys-11.webp"
+        },
+        {
+          "emoji": "🫧",
+          "title": "Пупырчатая плёнка",
+          "caption": "Я бы оставил тебе последний ряд. Лопаешь по одной или скручиваешь весь лист?",
+          "photoQuery": "bubble wrap sheet",
+          "img": "img/little-joys-12.webp"
+        }
+      ],
+      "img": "img/cover-little-joys.webp"
+    },
+    {
+      "id": "flags",
+      "title": "Мелочи с характером",
+      "emoji": "🚩",
+      "photoQuery": "messy dining table",
+      "labels": {
+        "left": "Мне окей",
+        "right": "Меня бесит",
+        "up": "Красный флаг 🚩"
+      },
+      "cards": [
+        {
+          "emoji": "📱",
+          "title": "Телефон за ужином",
+          "caption": "Я успел рассказать пол-истории, а собеседник всё ещё листает ленту. Как тебе такое?",
+          "photoQuery": "smartphone dinner table",
+          "img": "img/flags-1.webp"
+        },
+        {
+          "emoji": "⏳",
+          "title": "«Пять минут» из дома",
+          "caption": "Я уже у кафе, а мне присылают «почти на месте» на фоне домашнего ковра.",
+          "photoQuery": "waiting cafe entrance",
+          "img": "img/flags-2.webp"
+        },
+        {
+          "emoji": "🍟",
+          "title": "«Я не хочу» и рука в твоей тарелке",
+          "caption": "У меня пропала самая хрустящая картофелина. Это флирт или повод заказать ещё?",
+          "photoQuery": "hand grabbing fries",
+          "img": "img/flags-3.webp"
+        },
+        {
+          "emoji": "🔊",
+          "title": "Видео вслух в вагоне",
+          "caption": "Я невольно дослушал рецепт чужой запеканки. Тебя бы выбесило?",
+          "photoQuery": "passenger smartphone train",
+          "img": "img/flags-4.webp"
+        },
+        {
+          "emoji": "🎬",
+          "title": "Спойлер за минуту до финала",
+          "caption": "Я уже догадывался, кто убийца, но хотел сам дойти. Простишь подсказку?",
+          "photoQuery": "television remote couch",
+          "img": "img/flags-5.webp"
+        },
+        {
+          "emoji": "🎙️",
+          "title": "Голосовое на девять минут",
+          "caption": "Я на третьей минуте всё ещё жду, зачем мне звонить в дверь. Слушаешь до конца?",
+          "photoQuery": "phone voice message",
+          "img": "img/flags-6.webp"
+        },
+        {
+          "emoji": "🎵",
+          "title": "Переключить песню на припеве",
+          "caption": "Я только приготовился подпевать. Дать мне допеть или можно листать дальше?",
+          "photoQuery": "car stereo controls",
+          "img": "img/flags-7.webp"
+        },
+        {
+          "emoji": "📚",
+          "title": "Загнуть уголок чужой книги",
+          "caption": "Я одолжил книгу и получил её обратно с новой системой закладок. Ты бы заметила?",
+          "photoQuery": "folded book corner",
+          "img": "img/flags-8.webp"
+        },
+        {
+          "emoji": "🧥",
+          "title": "Держать очередь для пятерых",
+          "caption": "Я встал за одним человеком, и тут подтянулась вся его компания. Ты бы сказала что-нибудь?",
+          "photoQuery": "people waiting queue",
+          "img": "img/flags-9.webp"
+        },
+        {
+          "emoji": "🏷️",
+          "title": "Официанту хамят",
+          "caption": "Я слышу, как из-за холодного кофе срываются на человеке за стойкой. Тебе легко вмешаться?",
+          "photoQuery": "cafe waiter counter",
+          "img": "img/flags-10.webp"
+        },
+        {
+          "emoji": "🚪",
+          "title": "Гости без предупреждения",
+          "caption": "Я только натянул домашние штаны, а в дверь уже звонят. Тебе нравятся такие сюрпризы?",
+          "photoQuery": "apartment door visitor",
+          "img": "img/flags-11.webp"
+        },
+        {
+          "emoji": "🗯️",
+          "title": "Шутка про то, что задело",
+          "caption": "Я сказал, что мне неприятно, а шутку повторили за тем же столом. Как бы ты отреагировала?",
+          "photoQuery": "friends talking table",
+          "img": "img/flags-12.webp"
+        }
+      ],
+      "img": "img/cover-flags.webp"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ordinary-day",
+      "q": "Какой обычный день тебе хотелось бы однажды прожить ещё раз?",
+      "placeholder": ""
+    },
+    {
+      "id": "small-detail",
+      "q": "Какую мелочь о тебе ты бы хотела, чтобы я запомнил?",
+      "placeholder": ""
+    },
+    {
+      "id": "laugh",
+      "q": "Что тебя недавно рассмешило так, что ты потом вспоминала и снова смеялась?",
+      "placeholder": ""
+    },
+    {
+      "id": "first-time",
+      "q": "Что ты давно хочешь попробовать хотя бы раз и что тебе в этом любопытно?",
+      "placeholder": ""
+    },
+    {
+      "id": "for-me",
+      "q": "А что ты сама хотела бы у меня спросить после этой игры?",
+      "placeholder": ""
+    }
+  ],
+  "final": {
+    "title": "Теперь мне ещё интереснее",
+    "subtitle": "От Радмира, для Арины",
+    "text": "Если захочешь, поделись ответами. Мне особенно любопытно, где ты свайпнула вверх быстрее, чем дочитала.",
+    "button": "Отправить Радмиру"
+  },
+  "sendTo": "RadmirAgent_bot",
+  "slug": "game-4db7e995b3",
+  "token": "2bScWUBz",
+  "version": 1
+}
