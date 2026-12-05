@@ -179,7 +179,7 @@
     },
     {
       "id": "music",
-      "title": "Музыка, которую ставлю на репит",
+      "title": "Твой плейлист на репите",
       "emoji": "🎧",
       "labels": {
         "left": "Переключу",
@@ -593,5 +593,5 @@
   "sendTo": "RadmirAgent_bot",
   "slug": "test-v2-edbc11aa",
   "token": "HnFOhpFc",
-  "version": 2
+  "version": 3
 }

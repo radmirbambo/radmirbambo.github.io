@@ -147,9 +147,10 @@ function playMusic() {
 }
 
 let preloadedPhotos = new Map();
+const versionedPhoto = (path) => path ? path + "?v=" + content.version : undefined;
 
 function cardImage(deck, index) {
-  return deck.cards[index].img;
+  return versionedPhoto(deck.cards[index].img);
 }
 
 function preloadCards(index) {
@@ -183,12 +184,12 @@ function creditLink(label, url) {
 }
 
 async function loadPhotoCredits(list) {
-  const response = await fetch("credits.json");
+  const response = await fetch("credits.json?v=" + content.version);
   if (!response.ok) throw new Error("Cannot load photo credits");
   const { photoFiles = [] } = await response.json();
   const groups = await Promise.all(photoFiles.map(async (file) => {
     try {
-      const group = await fetch(file);
+      const group = await fetch(file + "?v=" + content.version);
       return group.ok ? await group.json() : null;
     } catch {
       return null;
@@ -295,7 +296,7 @@ function introScreen() {
 
 function deckScreen({ deck, deckIndex }) {
   return cover({
-    title: deck.title, emoji: deck.emoji, variant: "deck", photo: deck.img, label: "Начать колоду", deckIndex,
+    title: deck.title, emoji: deck.emoji, variant: "deck", photo: versionedPhoto(deck.img), label: "Начать колоду", deckIndex,
     body: deck.subtitle ? [node("p", "", deck.subtitle)] : [],
   });
 }
@@ -634,8 +635,9 @@ function finalScreen() {
   send.href = telegramUrl(message);
   send.target = "_blank";
   send.rel = "noopener noreferrer";
+  send.addEventListener("click", () => copyMessage(message));
   actions.append(send, button("Скопировать", "secondary", () => copyMessage(message)),
-    node("p", "hint send-help", "Если Telegram открыл пустой чат, скопируй ответы, вставь их в чат с ботом и отправь."));
+    node("p", "hint send-help", "Если поле в Telegram пустое — вставь ответы и отправь."));
   section.append(hero, actions);
 
   const top = summaryPanel("⭐ Топ-суперлайки");
@@ -707,7 +709,7 @@ function cardKey(deck, card) {
 
 async function start() {
   try {
-    const response = await fetch("./content.json");
+    const response = await fetch("./content.json" + location.search, {cache: "no-cache"});
     if (!response.ok) throw new Error("Cannot load content");
     content = await response.json();
     steps = [{ kind: "intro" }];
