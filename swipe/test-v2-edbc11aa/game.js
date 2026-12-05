@@ -635,7 +635,7 @@ function finalScreen() {
   send.target = "_blank";
   send.rel = "noopener noreferrer";
   actions.append(send, button("Скопировать", "secondary", () => copyMessage(message)),
-    node("p", "hint", "Если Telegram открыл пустой чат, скопируй ответы, вставь их в чат с ботом и отправь."));
+    node("p", "hint send-help", "Если Telegram открыл пустой чат, скопируй ответы, вставь их в чат с ботом и отправь."));
   section.append(hero, actions);
 
   const top = summaryPanel("⭐ Топ-суперлайки");

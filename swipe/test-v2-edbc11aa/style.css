@@ -431,3 +431,5 @@ textarea::placeholder { color: var(--muted); }
   box-shadow: 0 4px 14px #7b355219;
 }
 [data-deck="flags"] .stamp::before { content: none; }
+
+.send-help { grid-column: 1 / -1; }
