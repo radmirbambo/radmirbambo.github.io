@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Шайхутдинов Радмир — резюме</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @page { size: A4; margin: 0; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #1a1a2e;
+    background: white;
+    font-size: 7.5pt;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  .page { width: 210mm; min-height: 297mm; padding: 7mm 15mm 6mm 15mm; position: relative; }
+
+  .header { display: flex; gap: 14px; margin-bottom: 6px; align-items: flex-start; }
+  .photo { width: 66px; height: 66px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; flex-shrink: 0; border: 2px solid #e8e8f0; }
+  .header-info { flex: 1; }
+  .name { font-size: 19pt; font-weight: 700; color: #1a1a2e; letter-spacing: -0.5px; }
+  .demographics { font-size: 7.5pt; color: #777; margin-bottom: 2px; }
+  .contacts-block { font-size: 7.5pt; color: #555; line-height: 1.45; }
+  .contact-label { color: #999; font-size: 7pt; }
+
+  .section-divider { font-size: 8pt; font-weight: 300; color: #999; border-bottom: 1px solid #ddd; padding-bottom: 1px; margin-top: 5px; margin-bottom: 3px; }
+
+  .exp-entry, .edu-entry { display: grid; grid-template-columns: 82px 1fr; gap: 10px; margin-bottom: 4px; }
+  .exp-dates, .edu-dates { font-size: 6.8pt; color: #888; line-height: 1.4; padding-top: 1px; }
+  .exp-company { font-size: 9pt; font-weight: 700; color: #1a1a2e; }
+  .exp-company-meta { font-size: 6.8pt; color: #999; margin-bottom: 1px; }
+  .exp-role { font-size: 8.2pt; font-weight: 600; color: #1a1a2e; margin-bottom: 1px; }
+  .exp-desc { font-size: 7.3pt; color: #333; line-height: 1.35; }
+  .exp-desc p { margin-bottom: 1px; padding-left: 12px; position: relative; }
+  .exp-desc p::before { content: "—"; position: absolute; left: 0; color: #bbb; }
+
+  .edu-name { font-size: 8.5pt; font-weight: 700; color: #1a1a2e; }
+  .edu-detail { font-size: 7.5pt; color: #555; line-height: 1.4; }
+
+  .skills-grid { display: grid; grid-template-columns: 82px 1fr; gap: 3px 10px; align-items: baseline; }
+  .skill-label { font-size: 6.8pt; color: #888; text-align: right; padding-right: 4px; }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 3px; }
+  .tag { background: #f3f3f8; color: #333; font-size: 6.8pt; padding: 1px 5px; border-radius: 3px; white-space: nowrap; }
+  .lang-row { font-size: 7.5pt; color: #444; }
+  .lang-level { color: #999; font-size: 6.8pt; }
+
+  .about-block { font-size: 7.3pt; color: #333; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <img src="img/radmir-cv.jpg" class="photo" alt="Радмир Шайхутдинов">
+    <div class="header-info">
+      <div class="name">Шайхутдинов Радмир</div>
+      <div class="demographics">Москва</div>
+      <div class="contacts-block">
+        <a href="tel:+79957804401">+7 995 780-44-01</a> &nbsp;·&nbsp; <a href="mailto:shaikhutdinov.ri@phystech.edu">shaikhutdinov.ri@phystech.edu</a> &nbsp;·&nbsp; <a href="mailto:Radmir_Shaykhutdinov@bba.skolkovo.ru">Radmir_Shaykhutdinov@bba.skolkovo.ru</a><br>
+        <span class="contact-label">Telegram:</span> <a href="https://t.me/radmirshaikh">@radmirshaikh</a> &nbsp;·&nbsp;
+        <span class="contact-label">Сайт:</span> <a href="https://radmirbambo.github.io">radmirbambo.github.io</a> &nbsp;·&nbsp;
+        <span class="contact-label">GitHub:</span> <a href="https://github.com/radmirbambo">github.com/radmirbambo</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">О себе</div>
+
+  <p class="about-block">Основатель стартапа, который автоматизирует работу брендов с блогерами. Учусь в МФТИ × Сколково, основал Бизнес-клуб МФТИ и веду практический курс по ИИ.</p>
+
+  <div class="section-divider">Опыт</div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">2026 – наст. время</div>
+    <div>
+      <div class="exp-company">Стартап: автоматизация работы брендов с блогерами</div>
+      <div class="exp-role">Основатель (solo founder)</div>
+      <div class="exp-desc">
+        <p>Бренду нужна команда менеджеров, чтобы найти авторов, договориться с ними, проследить за выходом публикаций и оценить результат.</p>
+        <p>Строю продукт, который ведёт весь цикл от подбора блогеров до отчёта по кампании. Сейчас запускаю первый пилот с брендом.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">с сентября 2025</div>
+    <div>
+      <div class="exp-company">Бизнес-клуб МФТИ</div>
+      <div class="exp-company-meta">Предпринимательское сообщество · <a href="https://t.me/MIPTbusinessclub">t.me/MIPTbusinessclub</a></div>
+      <div class="exp-role">Основатель и руководитель</div>
+      <div class="exp-desc">
+        <p>Запустил клуб с нуля и отбирал первых резидентов. На конец сентября 2026 в клубе было 35 основателей компаний.</p>
+        <p>К октябрю 2026 провёл 7 открытых мероприятий, которые собрали около 1500 человек очно. В ноябре 2026 в канале клуба было 2600+ подписчиков.</p>
+        <p>Вёл интервью на сцене с Михаилом Кучментом (Hoff), Борисом Глазковым (Роскосмос) и Виктором Кузнецовым (ВсеИнструменты.ру).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">с июля 2026<br>проект на паузе</div>
+    <div>
+      <div class="exp-company">Голосовой администратор для стоматологий</div>
+      <div class="exp-role">Сооснователь, отвечал за продукт</div>
+      <div class="exp-desc">
+        <p>С партнёром собрали прототип на Voximplant. Он отвечает на входящие звонки и записывает пациентов на приём.</p>
+        <p>Проверил, как клиники отвечают на заявки с сайтов. Мой агент оставил заявки в 56 клиниках Москвы. Перезвонили 20 клиник, из них 10 – в течение 5 минут.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">с ноября 2026</div>
+    <div>
+      <div class="exp-company"><a href="https://t.me/radmiraiforpeople_bot">Практический курс по ИИ</a></div>
+      <div class="exp-role">Автор и ведущий</div>
+      <div class="exp-desc">
+        <p>На встречах разбираем задачи участников. В домашней работе участники собирают своего агента для учёбы или проекта.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">2026</div>
+    <div>
+      <div class="exp-company">«Полистэкс»</div>
+      <div class="exp-role">Консалтинг</div>
+      <div class="exp-desc">
+        <p>Для производителя стройматериалов обновил <a href="https://polisteks.ru/">сайт</a> и карточки в Яндекс Картах и 2ГИС. Добавил поиск по каталогу на телефоне.</p>
+        <p>Разобрал продажи по данным 1С, собрал для команды список клиентов и написал сценарий обзвона.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">июль–август 2025</div>
+    <div>
+      <div class="exp-company">Консалтинговая компания</div>
+      <div class="exp-company-meta">Летняя работа между семестрами</div>
+      <div class="exp-role">Бизнес-ассистент CEO</div>
+      <div class="exp-desc">
+        <p>Описал операционные процессы, написал регламенты, выстроил отдел найма.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-dates">2023–2025</div>
+    <div>
+      <div class="exp-company">Мероприятия и PR в ВШЭ</div>
+      <div class="exp-role">Руководитель PR-отдела студорганизации</div>
+      <div class="exp-desc">
+        <p>Организовал «Посвящение» (350 участников, 100 организаторов, бюджет 1,7 млн ₽) и «Детектив» (250 участников, 80 организаторов).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">Образование</div>
+
+  <div class="edu-entry">
+    <div class="edu-dates">2024 – наст. время</div>
+    <div>
+      <div class="edu-name">МФТИ × Школа управления «Сколково», Физтех-школа бизнеса высоких технологий</div>
+      <div class="edu-detail">Бизнес-бакалавриат на двух треках<br>Технический: матанализ, дифференциальные уравнения, теория вероятностей, матстатистика, ML, анализ данных. В Сколково: маркетинг, поведенческая экономика, лидерство, философия, социология.</div>
+    </div>
+  </div>
+
+  <div class="edu-entry">
+    <div class="edu-dates">2023–2025<br>2 курса</div>
+    <div>
+      <div class="edu-name">НИУ «Высшая школа экономики»</div>
+      <div class="edu-detail">Инженерная программа. На курсе по LLM с командой сделал <a href="https://github.com/radmirbambo/podkast-llm">podkast-llm</a> – Telegram-бота, который рекомендует подкасты из каталога Яндекс Музыки и понимает голосовые сообщения.</div>
+    </div>
+  </div>
+
+  <div class="section-divider">Навыки</div>
+
+  <div class="skills-grid">
+    <div class="skill-label">Языки</div>
+    <div>
+      <span class="lang-row">Русский <span class="lang-level">— родной</span></span> &nbsp;&nbsp;
+      <span class="lang-row">Английский <span class="lang-level">— B2 (Upper-Intermediate)</span></span>
+    </div>
+
+    <div class="skill-label">Продукт</div>
+    <div class="skill-tags">
+      <span class="tag">Проверка гипотез</span>
+      <span class="tag">Исследования клиентов</span>
+      <span class="tag">Тайный покупатель</span>
+      <span class="tag">B2B-продажи</span>
+      <span class="tag">Переговоры с C-level</span>
+      <span class="tag">Партнёрства</span>
+    </div>
+
+    <div class="skill-label">AI</div>
+    <div class="skill-tags">
+      <span class="tag">Claude API</span>
+      <span class="tag">LLM-агенты</span>
+      <span class="tag">Tool calling</span>
+      <span class="tag">Structured output</span>
+      <span class="tag">Prompt Engineering</span>
+      <span class="tag">RAG</span>
+      <span class="tag">Дообучение эмбеддингов</span>
+      <span class="tag">Whisper</span>
+    </div>
+
+    <div class="skill-label">Разработка</div>
+    <div class="skill-tags">
+      <span class="tag">Python</span>
+      <span class="tag">Playwright</span>
+      <span class="tag">Telegram Bot API</span>
+      <span class="tag">Voximplant</span>
+      <span class="tag">Git</span>
+      <span class="tag">Railway</span>
+      <span class="tag">CatBoost</span>
+      <span class="tag">NLP</span>
+    </div>
+
+    <div class="skill-label">Люди и процессы</div>
+    <div class="skill-tags">
+      <span class="tag">Координация команды</span>
+      <span class="tag">Найм</span>
+      <span class="tag">Регламенты</span>
+      <span class="tag">Организация мероприятий</span>
+      <span class="tag">Публичные выступления</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
